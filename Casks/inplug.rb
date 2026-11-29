@@ -1,6 +1,6 @@
 cask "inplug" do
-  version "1.1.44"
-  sha256 "e93e73ece00ee661fd505c26101929f8d6352780c15bc2d4c4ac6048256cbbfd"
+  version "1.1.45"
+  sha256 "1f15413ab7e4ad5289571dda0d477f034ba854d52e1eca6a420e4e8ebdfa6ed0"
 
   url "https://github.com/inplugapp/InPlug-releases/releases/download/v#{version}/InPlug.dmg"
   name "InPlug"
