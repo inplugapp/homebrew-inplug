@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "instream" do
-  version "0.4.3"
-  sha256 "011d88124acf8b6d78698c29df9ec8938666b7c41385085aa11f300d557bc535"
+  version "0.4.4"
+  sha256 "775e46f13da1c0998ce91c700f0b015c059d692385409d91c6cab2867a409398"
 
   url "https://github.com/inplugapp/InStream-releases/releases/download/v#{version}/InStream.zip",
       verified: "github.com/inplugapp/InStream-releases/"
