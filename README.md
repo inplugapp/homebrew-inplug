@@ -16,4 +16,4 @@ brew trust inplugapp/inplug
 brew install --cask instream
 ```
 
-[InStream](https://inplug.app/instream/): people you invite hear your mix live on their phone. For Macs with an Apple chip, macOS 13 or later.
+[InStream](https://inplug.app/instream/): people you invite hear your mix live on their phone. For Macs with macOS 13 or later, Apple chip or Intel.

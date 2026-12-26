@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "instream" do
-  version "0.5.0"
-  sha256 "03790eaab79a2e9be3f628da40e14c029b8ee694e1b4ea02ff05f8649a30d32b"
+  version "0.5.1"
+  sha256 "639329d22f0d0726dbe8ed6400a4b384ca5ff977b0a0e34b3850e9c989255d64"
 
   url "https://github.com/inplugapp/InStream-releases/releases/download/v#{version}/InStream.zip",
       verified: "github.com/inplugapp/InStream-releases/"
@@ -16,7 +16,6 @@ cask "instream" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :ventura
 
   audio_unit_plugin "InStream.component"
